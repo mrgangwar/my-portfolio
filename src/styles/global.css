@@ -1,0 +1,72 @@
+/* ===== RESET & GLOBAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --beige: #fdf6ec;
+  --white: #ffffff;
+  --brown: #6b4f36;
+  --tan: #b08968;
+}
+
+body {
+  background-color: var(--beige);
+  color: var(--brown);
+  overflow-x: hidden;
+  width: 100%;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===== GLOBAL SECTIONS ===== */
+section {
+  width: 100%;
+  margin: 0 auto;
+  padding: 50px 30px; /* reduced height */
+  max-width: 1400px;
+}
+
+@media (max-width: 1024px) {
+  section {
+    padding: 40px 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 30px 20px;
+  }
+}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--tan);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brown);
+}
+
+/* ===== SCROLL REVEAL ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.9s ease;
+}
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}

@@ -1,0 +1,36 @@
+.about {
+  text-align: center;
+  /* background: var(--white); */
+  color: var(--brown);
+  padding: 60px 30px;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.about p {
+  font-size: 1rem;
+  margin: 8px 0;
+  color: #7a6753;
+}
+
+.about-details {
+  margin-top: 20px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding: 40px 20px;
+  }
+
+  .about h2 {
+    font-size: 1.6rem;
+  }
+
+  .about p {
+    font-size: 0.95rem;
+  }
+}

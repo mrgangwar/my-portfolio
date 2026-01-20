@@ -1,0 +1,52 @@
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --beige: #fdf6ec;
+  --white: #ffffff;
+  --brown: #6b4f36;
+  --tan: #b08968;
+}
+
+body {
+  background-color: var(--beige);
+  color: var(--brown);
+  overflow-x: hidden;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+section {
+  width: 100%;
+  max-width: 1400px; /* 💡 Wider on desktop */
+  margin: 0 auto;
+  padding: 50px 10px;
+}
+
+/* Text */
+h1, h2, h3, h4, h5 {
+  color: var(--brown);
+  font-weight: 600;
+}
+
+/* Scroll Reveal Animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 1s ease;
+}
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}

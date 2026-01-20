@@ -1,0 +1,189 @@
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--beige);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  box-sizing: border-box;
+}
+
+/* Main container */
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  width: 100%;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+/* Text section */
+.hero-text {
+  flex: 1;
+  text-align: left;
+  color: var(--brown);
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 1rem;
+  color: #7a6753;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn.primary {
+  background: var(--tan);
+  color: var(--white);
+}
+
+.btn.primary:hover {
+  background: var(--brown);
+  transform: scale(1.05);
+}
+
+.btn.secondary {
+  background: var(--white);
+  color: var(--brown);
+  border: 2px solid var(--tan);
+}
+
+.btn.secondary:hover {
+  background: var(--tan);
+  color: var(--white);
+}
+
+/* Social icons */
+.social-icons {
+  display: flex;
+  gap: 20px;
+  font-size: 1.5rem;
+  margin-top: 10px;
+}
+
+.social-icons a {
+  color: var(--brown);
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: var(--tan);
+  transform: scale(1.2);
+}
+
+/* Image section */
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-pic {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid var(--tan);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* Responsive design */
+@media (max-width: 992px) {
+  .hero-container {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .hero-text {
+    text-align: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  /* ✅ Center social icons on small screens */
+  .social-icons {
+    justify-content: center;
+  }
+
+  .profile-pic {
+    width: 220px;
+    height: 220px;
+  }
+
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .hero-text p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 40px 20px;
+  }
+
+  .hero-text h1 {
+    font-size: 1.7rem;
+  }
+
+  .hero-text p {
+    font-size: 0.9rem;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* ✅ Center icons even tighter on very small screens */
+  .social-icons {
+    justify-content: center;
+    gap: 16px;
+  }
+}

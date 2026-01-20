@@ -1,0 +1,12 @@
+.footer {
+  background: var(--beige);
+  text-align: center;
+  padding: 25px 20px;
+  color: var(--brown);
+  font-size: 0.95rem;
+  border-top: 1px solid #e3d5ca;
+}
+
+.footer p {
+  margin: 5px 0;
+}
